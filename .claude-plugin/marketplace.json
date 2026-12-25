@@ -1,0 +1,13 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "stingy",
+  "description": "A \"feature → files\" text map so that Claude Code searches less.",
+  "owner": { "name": "Zeffarrier", "url": "https://github.com/Zeffarrier" },
+  "plugins": [
+    {
+      "name": "stingy",
+      "description": "Gives Claude the STINGY.md map when a session starts and keeps it up to date.",
+      "source": "./"
+    }
+  ]
+}

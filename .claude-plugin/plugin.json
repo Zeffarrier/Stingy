@@ -1,0 +1,10 @@
+{
+  "name": "stingy",
+  "version": "0.2.0",
+  "description": "A \"feature → files\" map in STINGY.md: delivered when the session starts, it fixes renames, assigns new files and reminds about what is left pending.",
+  "author": { "name": "Zeffarrier", "url": "https://github.com/Zeffarrier" },
+  "homepage": "https://github.com/Zeffarrier/stingy",
+  "repository": "https://github.com/Zeffarrier/stingy",
+  "license": "MIT",
+  "keywords": ["map", "context", "tokens"]
+}
